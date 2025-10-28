@@ -1,0 +1,20 @@
+{
+  "points": [
+    { "id": 1, "name": "Washington", "lat": 38.8951, "lng": -77.0364 },
+    { "id": 2, "name": "Arlington", "lat": 38.8816, "lng": -77.0910 }
+  ],
+  "polygons": [
+    {
+      "id": 1,
+      "name": "US Population Density",
+      "coordinates": [
+        [
+          [37.77, -122.43],
+          [37.77, -122.41],
+          [37.75, -122.41],
+          [37.75, -122.43]
+        ]
+      ]
+    }
+  ]
+}
