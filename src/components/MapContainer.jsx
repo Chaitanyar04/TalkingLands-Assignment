@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { MapContainer, TileLayer, Marker, Popup, Polygon } from 'react-leaflet';
 import data from '../data/spatialData.json';
-import L from 'leaflet';
+// import L from 'leaflet';
 import InfoCard from './InfoCard';
 
 const MapComponent = () => {
